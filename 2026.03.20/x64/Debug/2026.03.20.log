@@ -1,0 +1,10 @@
+﻿  Actor.cpp
+C:\work\2026.03.20\Actor.cpp(32,14): warning C4390: ';': empty controlled statement found; is this the intent?
+  Goblin.cpp
+  main.cpp
+  Monster.cpp
+  Player.cpp
+  Slime.cpp
+  Wildboar.cpp
+  Generating Code...
+  2026.03.20.vcxproj -> C:\work\2026.03.20\x64\Debug\2026.03.20.exe
